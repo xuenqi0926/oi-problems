@@ -14,6 +14,6 @@ category: 题单
 | 4   |  D - Move One Card Left   | AT  |  [D - Move One Card Left](https://atcoder.jp/contests/abc484/tasks/abc484_d)   |      普及 | 无      |
 | 5   | E - Subsegment Sum Finder | AT  | [E - Subsegment Sum Finder](https://atcoder.jp/contests/abc484/tasks/abc484_e) | 普及+/提高- | 无      |
 | 6   | F - Make them monochrome  | AT  | [F - Make them monochrome](https://atcoder.jp/contests/abc484/tasks/abc484_f)  | 普及+/提高- | 无      |
-| 7   | G - Wildcard Construction | AT  | [G - Wildcard Construction](https://atcoder.jp/contests/abc484/tasks/abc484_g) |       - | 无      |
+| 7   | G - Wildcard Construction | AT  | [G - Wildcard Construction](https://atcoder.jp/contests/abc484/tasks/abc484_g) | 省选/NOI- | 无      |
 
 题解：[ABC 484 题解 - xuenqi 的博客](https://xuenqi0926.github.io/blog/posts/abc-484-editorial/)
