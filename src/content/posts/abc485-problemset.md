@@ -18,4 +18,4 @@ category: 题单
 | 6   |         F - Big Bridge         | AT  |         [F - Big Bridge](https://atcoder.jp/contests/abc485/tasks/abc485_f)         |      提高 | 无      |
 | 7   | G - Similar Adjacent Subarrays | AT  | [G - Similar Adjacent Subarrays](https://atcoder.jp/contests/abc485/tasks/abc485_g) | 省选/NOI- | 无      |
 
-题解：[ABC 484 题解 - xuenqi 的博客](https://xuenqi0926.github.io/blog/posts/abc-484-editorial/)
+题解：[ABC 485 题解 - xuenqi 的博客](https://xuenqi0926.github.io/blog/posts/abc-485-editorial/)
